@@ -172,7 +172,7 @@ with assessment_tab:
         submitted = st.form_submit_button(
             "Predict Machine Condition",
             type="primary",
-            use_container_width=True
+            width="stretch"
         )
 
     st.caption(
@@ -320,12 +320,12 @@ with performance_tab:
     st.dataframe(
         results.round(4),
         hide_index=True,
-        use_container_width=True
+        width="stretch"
     )
 
     st.image(
         str(BASE_DIR / "results/model_comparison.png"),
-        use_container_width=True
+        width="stretch"
     )
 
     st.subheader("Confusion Matrix")
@@ -362,7 +362,7 @@ with performance_tab:
 
         st.image(
             str(importance_path),
-            use_container_width=True
+            width="stretch"
         )
 
 

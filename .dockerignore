@@ -1,0 +1,16 @@
+
+.venv/
+.git/
+.gitignore
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+notebooks/
+reports/
+.env
+.env.*

@@ -1,0 +1,15 @@
+
+services:
+  smartpredict:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: smartpredict:1.0
+
+    container_name: smartpredict-app
+
+    ports:
+      - "127.0.0.1:8501:8501"
+
+    restart: unless-stopped
