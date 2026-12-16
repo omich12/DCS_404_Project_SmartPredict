@@ -1,0 +1,23 @@
+{
+    "model_name": "Decision Tree",
+    "feature_set": "Engineered",
+    "cv_f1_score": 0.8921034057815411,
+    "best_parameters": {
+        "model__class_weight": null,
+        "model__max_depth": 5
+    },
+    "test_metrics": {
+        "Accuracy": 0.9925,
+        "Precision": 0.9491525423728814,
+        "Recall": 0.8235294117647058,
+        "F1-score": 0.8818897637795275
+    },
+    "training_records": 8000,
+    "testing_records": 2000,
+    "confusion_matrix": {
+        "true_negative": 1929,
+        "false_positive": 3,
+        "false_negative": 12,
+        "true_positive": 56
+    }
+}
